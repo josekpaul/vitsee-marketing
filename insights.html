@@ -10,14 +10,19 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-389RD2V3CB"></script>
+<!-- Google tag (gtag.js). Not loaded when the browser sends Global Privacy Control: the Privacy Policy
+     (app.vitsee.com/privacy) promises this. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-389RD2V3CB');
+  if (!navigator.globalPrivacyControl) {
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-389RD2V3CB';
+    document.head.appendChild(ga);
+    gtag('js', new Date());
+    gtag('config', 'G-389RD2V3CB');
+  }
 </script>
 </head>
 <body>
@@ -176,8 +181,9 @@
     <div class="footer-bottom">
       <span>&copy; 2026 VitSee. All rights reserved.</span>
       <div class="footer-bottom-links">
-        <a href="contact.html">Privacy</a>
-        <a href="contact.html">Terms</a>
+        <a href="https://app.vitsee.com/privacy">Privacy</a>
+        <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
+        <a href="https://app.vitsee.com/terms">Terms</a>
       </div>
     </div>
   </div>
