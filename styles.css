@@ -315,6 +315,14 @@ a {
   animation: fadeUp 0.6s ease 0.24s both;
 }
 
+/* Where VitSee has data, said plainly under the sign-up button */
+.hero-note {
+  margin: -0.75rem 0 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
 .hero-trust {
   display: flex;
   gap: 2rem;
