@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Features | VitSee</title>
-<meta name="description" content="How VitSee works out what care costs: Find care in plain words, typical prices by setting with Medicare as a yardstick, every Ohio facility cheapest first, your estimated share, and an assistant that can check a bill.">
+<meta name="description" content="How VitSee works out what care costs: search in your own words, typical prices compared with Medicare, every Ohio facility cheapest first, an estimate of your share, and an assistant that can check a bill.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="assets/vitsee-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -88,9 +88,9 @@
         <div class="reveal">
           <span class="section-label">Find care</span>
           <h2>Start from what you need, in your own words.</h2>
-          <p>Pick from common care, grouped the way people think about it: checkups and screening, scans, bones and joints, digestive, eyes, surgery, sleep, and pain and spine. Or type what you need. VitSee matches everyday words like "torn meniscus", "tkr" or "heartburn" to the right procedure.</p>
+          <p>Pick from common care, grouped into areas such as scans, bones and joints, and sleep. Or type what you need. VitSee matches everyday words like "torn meniscus", "tkr" or "heartburn" to the right procedure.</p>
           <ul class="ticks">
-            <li>19 common procedures priced as a whole visit, from the facility to the surgeon</li>
+            <li>19 common procedures priced as a whole visit, including the facility and the surgeon</li>
             <li>Hundreds more procedures and tests, by name or billing code</li>
             <li>Mark a service Required, and only facilities that price it are listed</li>
           </ul>
@@ -132,11 +132,11 @@
       <div class="feature-row reverse" id="settings">
         <div class="reveal">
           <span class="section-label">Cost by setting</span>
-          <h2>See the typical price, and how far it ranges.</h2>
-          <p>For each type of facility, VitSee shows the typical price (the middle one, so a few extreme prices can't skew it), the range from lowest to highest, and the band where half of all prices fall. An amber marker shows what Medicare pays for the same service, so you can tell a high price from a fair one.</p>
+          <h2>See the typical price and the range.</h2>
+          <p>For each type of facility, VitSee shows the typical price, the lowest and highest prices, and the band where the middle half of prices fall. The typical price is the median, so a few very high or very low prices don't distort it. An amber marker shows what Medicare pays for the same service, which helps you judge whether a price is high.</p>
           <ul class="ticks">
             <li>"vs Medicare" shows each typical price as a multiple of Medicare's</li>
-            <li>A setting with fewer than 5 facilities is marked "few", since its typical price is only a hint</li>
+            <li>A setting with fewer than 5 facilities is marked "few", because its typical price is less reliable</li>
             <li>When prices vary more between facilities than between types of facility, the page tells you</li>
           </ul>
         </div>
@@ -181,7 +181,7 @@
         <div class="reveal">
           <span class="section-label">Provider list</span>
           <h2>Every facility, cheapest first.</h2>
-          <p>Each card leads with the total: the facility's own negotiated rate plus the plan's typical doctor's rate, with both parts shown. Your estimated share sits beneath it. Open a card to see what's in the price and what isn't, or tick two and compare them side by side.</p>
+          <p>Each card shows the total price first. The total is the facility's own negotiated rate plus the plan's typical doctor's rate, and both parts are shown. Your estimated share is just below. Open a card to see what the price includes, or tick two cards to compare them side by side.</p>
           <ul class="ticks">
             <li>Filter by hospital, surgery center or critical access hospital, with a count for each</li>
             <li>Narrow the list by city or by provider name</li>
@@ -240,12 +240,12 @@
       <div class="feature-row reverse" id="you-pay">
         <div class="reveal">
           <span class="section-label">You pay</span>
-          <h2>An estimate of your share, from your own plan.</h2>
-          <p>Add your plan's deductible, coinsurance and out-of-pocket maximum on My plan, plus what you've already paid this year. VitSee then estimates your share of every price: everything until the deductible is met, then your coinsurance, and never more than your out-of-pocket maximum.</p>
+          <h2>An estimate of what you would pay.</h2>
+          <p>On My plan, enter your deductible, coinsurance and out-of-pocket maximum, plus what you've already paid this year. VitSee then estimates your share of every price. You pay the full price until you meet your deductible, then your coinsurance percentage, up to your out-of-pocket maximum.</p>
           <ul class="ticks">
             <li>If your coinsurance is missing, VitSee assumes 20% and tells you so</li>
-            <li>If your deductible is unknown, it shows no estimate at all, because a guess would mislead you</li>
-            <li>A screening mammogram counts as preventive care, at $0 to you</li>
+            <li>If your deductible is unknown, VitSee shows no estimate, because a guess could be far off</li>
+            <li>A screening mammogram counts as preventive care, so you pay $0</li>
           </ul>
         </div>
         <div class="reveal">
@@ -270,19 +270,19 @@
     <div class="wrap">
       <div class="section-head center reveal">
         <span class="section-label">What's not included</span>
-        <h2>Totals that say what they leave out</h2>
-        <p>A price that hides its gaps leads you to the wrong choice. Every search carries notes about what its total covers. These are the ones you'll see.</p>
+        <h2>What a total leaves out</h2>
+        <p>No single price covers every bill from a procedure. Each search comes with notes on what its total includes and what it doesn't. These are the notes you'll see.</p>
       </div>
       <div class="notes-grid">
         <div class="note-card reveal">
           <span class="note-tag">Billed by the unit</span>
           <h3>Anesthesia and therapy</h3>
-          <p>Anesthesia and physical therapy are billed per unit of time. VitSee shows the rate per unit beside the total and keeps it out of the sum, so the total never looks more complete than it is.</p>
+          <p>Anesthesia and physical therapy are billed per unit of time, and the number of units varies. VitSee shows the rate per unit next to the total and doesn't add it in.</p>
         </div>
         <div class="note-card reveal">
           <span class="note-tag">Inpatient stays</span>
           <h3>Knee and hip replacements</h3>
-          <p>These are often done as a hospital stay, which plans pay in a different way. Their totals cover the outpatient route only, and the page says so up front.</p>
+          <p>These are often done with a hospital stay, which plans pay for differently. Their totals cover outpatient surgery only, and the page says so at the top.</p>
         </div>
         <div class="note-card reveal">
           <span class="note-tag">Billed by someone else</span>
@@ -292,17 +292,17 @@
         <div class="note-card reveal">
           <span class="note-tag info">If something is found</span>
           <h3>Polyp removal or biopsy</h3>
-          <p>A colonoscopy or upper endoscopy can turn into a polyp removal or a biopsy. VitSee shows that procedure's typical price beside the main one, kept separate.</p>
+          <p>During a colonoscopy or upper endoscopy, the doctor may remove a polyp or take a biopsy. VitSee shows the typical price for that as a separate figure next to the main price.</p>
         </div>
         <div class="note-card reveal">
           <span class="note-tag info">No facility prices</span>
-          <h3>When a plan's files are silent</h3>
-          <p>Some plans publish no facility price for a procedure. VitSee says so in plain words and shows Medicare's price as a yardstick. A doctor's fee alone would understate the bill, so it's never shown as the cost.</p>
+          <h3>When a plan has no facility price</h3>
+          <p>Some plans publish no facility price for a procedure. VitSee tells you, and shows Medicare's price for comparison. It never shows the doctor's fee alone as the cost, because that would look much lower than the real bill.</p>
         </div>
         <div class="note-card reveal">
           <span class="note-tag info">Data errors</span>
-          <h3>Obvious mistakes are set aside</h3>
-          <p>Rate files contain placeholder and mistyped values. A rate far below what Medicare pays is treated as an error, left out, and counted on the page. A hospital listed several times at one price counts once.</p>
+          <h3>Obvious mistakes are left out</h3>
+          <p>Rate files contain placeholder and mistyped values. VitSee treats a rate far below Medicare's as an error, leaves it out, and shows how many were left out. A hospital listed several times at the same price counts once.</p>
         </div>
       </div>
     </div>
@@ -315,10 +315,10 @@
       <div class="feature-row" id="assistant">
         <div class="reveal">
           <span class="section-label">Assistant</span>
-          <h2>Ask a question. Check a bill.</h2>
-          <p>The assistant works from the same prices as Find care, with your plan's terms. Ask what a procedure would cost you, which facilities near you charge least, or whether a line on a bill matches your plan's rate. It sticks to costs and coverage. For anything medical it points you to your doctor, and in an emergency, to 911.</p>
+          <h2>Ask about costs, or check a bill.</h2>
+          <p>The assistant uses the same prices as Find care, along with your plan's details. Ask what a procedure would cost you, which facilities near you charge the least, or whether a line on a bill matches your plan's rate. It only answers questions about costs and coverage. For medical questions it refers you to your doctor, and in an emergency, to 911.</p>
           <ul class="ticks">
-            <li>Checks each line of a bill against your plan's rate and Medicare's, like for like</li>
+            <li>Checks each line of a bill against your plan's rate and Medicare's rate for the same service</li>
             <li>Save a conversation to pick it up later, or delete your chat history whenever you like</li>
             <li>Rate any reply with a thumbs up or down</li>
           </ul>
@@ -348,11 +348,11 @@
       <div class="feature-row reverse" id="help">
         <div class="reveal">
           <span class="section-label">Help and feedback</span>
-          <h2>Explanations right where the numbers are.</h2>
-          <p>Tap the &#9432; beside a figure for a short explanation, or open the help panel for seven plain-English guides. Something looks wrong, or there's a procedure you can't find? The Feedback button is at the top of every page in the app, and it comes straight to us.</p>
+          <h2>Explanations next to the numbers.</h2>
+          <p>Tap the &#9432; beside a figure for a short explanation, or open the help panel for seven short guides. If something looks wrong or you can't find a procedure, use the Feedback button at the top of every page in the app. It comes straight to us.</p>
           <ul class="ticks">
             <li>Help opens at the topic for the page you're on</li>
-            <li>Feedback can include what you're looking at, only if you tick the box</li>
+            <li>Feedback includes what you're looking at only if you tick the box</li>
             <li>"Report a wrong price" on any provider comes straight to our team</li>
           </ul>
         </div>
@@ -384,8 +384,8 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="section-label">Privacy</span>
-        <h2>What you look up is health information. We treat it that way.</h2>
-        <p>Before you use VitSee, we ask for your consent to use your health information, separately from the Terms. Here is what that consent covers, and what it never will.</p>
+        <h2>We treat your searches as health information</h2>
+        <p>Before you use VitSee, we ask for your consent to use your health information, separately from the Terms of Service. Here is what we do and don't do with it.</p>
       </div>
       <div class="privacy-grid reveal">
         <div class="privacy-item">
@@ -453,11 +453,11 @@
         </div>
         <div class="source-card medicare">
           <h3>Medicare</h3>
-          <p class="count">The yardstick</p>
+          <p class="count">For comparison</p>
           <ul><li>Physician fee schedule</li><li>Hospital outpatient payment rates</li><li>Surgery center payment rates</li></ul>
         </div>
       </div>
-      <p class="care-note reveal">VitSee covers Ohio only for now. Looking for your plan or your state? <a href="contact.html">Tell us which one</a>, and we'll know where to go next.</p>
+      <p class="care-note reveal">VitSee covers Ohio only for now. Looking for your plan or your state? <a href="contact.html">Tell us which one</a>. It helps us decide where to go next.</p>
     </div>
   </section>
 
