@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>About | VitSee</title>
-<meta name="description" content="VitSee turns the price files insurers publish into prices you can read and compare, so you can see what care costs before you book. Now piloting in Ohio.">
+<meta name="description" content="VitSee turns the price files insurers publish into prices you can read and compare, so you can see what care costs before you book. Now piloting in Ohio with six plans from three insurers.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="assets/vitsee-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
 <!-- Google tag (gtag.js). Not loaded when the browser sends Global Privacy Control: the Privacy Policy
      (app.vitsee.com/privacy) promises this. -->
 <script>
@@ -26,103 +27,96 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="brand">
-      <img src="assets/vitsee-logo.png" alt="VitSee logo">
+    <a href="index.html" class="brand" aria-label="VitSee home">
+      <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
       <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
     </a>
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
+    <span class="area-badge" title="VitSee has prices for Ohio only for now">Ohio</span>
+    <nav class="main-nav" aria-label="Main">
       <a href="features.html">Features</a>
       <a href="insights.html">Insights</a>
-      <a href="about.html" class="active">About</a>
+      <a href="about.html" class="active" aria-current="page">About</a>
       <a href="contact.html">Contact</a>
+      <div class="nav-mobile-actions">
+        <a href="https://app.vitsee.com/login" class="btn btn-ghost">Sign in</a>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent">Get started</a>
+      </div>
     </nav>
     <div class="header-actions">
-      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign In</a>
-      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get Started</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign in</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <section style="padding-bottom: 0;">
+  <div class="page-head center">
     <div class="wrap">
-      <div class="section-head center reveal">
-        <span class="section-label">About VitSee</span>
-        <h2>Healthcare pricing shouldn't be a secret.</h2>
-        <p>We built VitSee to turn huge, messy price files into prices a person can read before the bill arrives.</p>
-      </div>
+      <span class="section-label">About VitSee</span>
+      <h1>Health care prices shouldn't be a secret.</h1>
+      <p class="lead">We built VitSee to turn the huge, messy price files insurers publish into prices a person can read, before the bill arrives.</p>
     </div>
-  </section>
+  </div>
 
-  <section>
-    <div class="wrap">
-      <div class="stat-strip reveal">
-        <div>
-          <strong>3</strong>
-          <span>insurers in Ohio</span>
-        </div>
-        <div>
-          <strong>7</strong>
-          <span>Ohio plans</span>
-        </div>
-        <div>
-          <strong>27 million</strong>
-          <span>negotiated rates loaded</span>
-        </div>
-        <div>
-          <strong>Hundreds</strong>
-          <span>of commonly shopped services</span>
-        </div>
-      </div>
+  <div class="wrap" style="margin-top:2.5rem">
+    <div class="stat-strip reveal">
+      <div><strong>3</strong><span>insurers: Anthem, Medical Mutual and UnitedHealthcare</span></div>
+      <div><strong>6</strong><span>Ohio plans</span></div>
+      <div><strong>27 million</strong><span>negotiated rates loaded</span></div>
+      <div><strong>19</strong><span>common procedures priced as a whole visit</span></div>
     </div>
-  </section>
+  </div>
 
   <section>
     <div class="wrap prose reveal">
       <h2>The problem</h2>
-      <p>Insurers and hospitals now have to publish their prices. But the files are huge and hard to read, and no patient could use them. So people choose care without knowing the price, and often pay much more than they needed to for the same procedure at another facility.</p>
+      <p>Insurers and hospitals now have to publish their prices. But the files are enormous and hard to read, and no patient could use them. So people choose care without knowing the price, and often pay much more than they needed to for the same procedure at another facility.</p>
 
       <h2>What we do</h2>
-      <p>VitSee reads the price files insurers publish, along with Medicare's payment rates, and turns them into a comparison. You can see what a procedure costs at each facility under your plan, and an estimate of what you would pay.</p>
+      <p>VitSee reads the rate files insurers publish, along with Medicare's payment schedules, and turns them into a comparison. For the procedure you choose, you see every facility's price under your plan, the typical price and range at hospitals and surgery centers, and an estimate of what you would pay. An assistant answers questions in plain English and can check a bill against your plan's rates.</p>
 
       <h2>Who it's for</h2>
       <p>Anyone who needs care they can plan ahead and wants to know the price first.</p>
 
       <h2>Where we are today</h2>
-      <p>VitSee is a pilot in Ohio. It covers Ohio facilities and the 7 Ohio plans we have loaded so far. It does not cover every plan, and it has nothing outside the state yet. We started in one state to get the numbers right. We will add more insurers and states from here.</p>
-      <p>Prices come from insurers' published files, which can lag behind new contracts, so treat them as estimates and confirm with your provider before you book. We don't show quality ratings yet, so a lower price here does not mean better or worse care.</p>
+      <p>VitSee is a pilot in Ohio. It covers six plans: Anthem Blue Access PPO and Blue HPN HMO, Medical Mutual SuperMed Plus, and UnitedHealthcare Choice-Plus, Choice-Plus PS1-50 and Navigate-Plus. It has nothing outside Ohio yet. We started in one state to get the numbers right, and we'll add insurers and states from here.</p>
+      <p>Prices come from insurers' published files, which can lag behind new contracts, so treat them as estimates and confirm with your provider before you book. We don't show quality ratings yet, so a lower price here says nothing about whether the care is better or worse.</p>
 
       <h2>Why now</h2>
       <p>Many plans make you pay the first part of each bill yourself, so the price matters before you book. Insurers already have to publish their negotiated rates. Ohio's HB 173, in effect since April 2025, also requires hospitals to post prices and lets the state fine those that don't. Published prices only help if people can read them. That's what VitSee does.</p>
     </div>
   </section>
 
-  <section>
+  <section class="band">
     <div class="wrap">
       <div class="section-head center reveal">
-        <span class="section-label">What we believe</span>
-        <h2>How we work</h2>
+        <span class="section-label">How we work</span>
+        <h2>Four rules we hold ourselves to</h2>
       </div>
       <div class="value-grid reveal">
         <div class="value-card">
           <h4>Show the data</h4>
-          <p>If the data exists, you should be able to read it in plain language, not dig through a file too big to open.</p>
+          <p>If the data exists, you should be able to read it in plain language, without digging through a file too big to open.</p>
         </div>
         <div class="value-card">
           <h4>Say where numbers come from</h4>
           <p>Every price shows where it came from, and every estimate says what it assumes.</p>
         </div>
         <div class="value-card">
-          <h4>Use your plan</h4>
-          <p>Estimates use your own plan's deductible and coinsurance, not a generic list price.</p>
+          <h4>Say what's missing</h4>
+          <p>When a total leaves something out, or a plan has no price at all, the page says so. A gap you can see beats a number you can't trust.</p>
+        </div>
+        <div class="value-card">
+          <h4>Treat searches as health data</h4>
+          <p>No ads, no data brokers and no trackers in the app, and one button that deletes everything.</p>
         </div>
       </div>
     </div>
@@ -130,10 +124,11 @@
 
   <section>
     <div class="wrap">
-      <div class="section-head center reveal">
+      <div class="section-head center reveal" style="margin-bottom:1rem">
         <span class="section-label">Who we are</span>
-        <p>We have worked with messy data for decades and turned it into decisions. Health care prices, buried in files almost nobody reads, are the next problem we want to fix.</p>
+        <h2>The team</h2>
       </div>
+      <p class="founders-intro reveal">We have worked with messy data for decades and turned it into decisions. Health care prices, buried in files almost nobody reads, are the next problem we want to fix.</p>
       <div class="founder-grid reveal">
         <div class="founder-card">
           <img class="founder-photo" src="assets/kurian-thomas.jpg" alt="Kurian Thomas">
@@ -151,12 +146,12 @@
     </div>
   </section>
 
-  <section>
+  <section style="padding-top:0">
     <div class="wrap">
       <div class="cta-banner reveal">
         <h2>See what your next visit might cost.</h2>
         <p>Create a free account and compare prices at Ohio facilities.</p>
-        <a href="https://app.vitsee.com/login" class="btn btn-accent btn-lg">Get Started Free</a>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent btn-lg">Get started free</a>
       </div>
     </div>
   </section>
@@ -167,33 +162,37 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="index.html" class="brand">
-          <img src="assets/vitsee-logo.png" alt="VitSee logo">
+        <a href="index.html" class="brand" aria-label="VitSee home">
+          <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
           <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
         </a>
-        <p>See the price of care before you book. Now piloting in Ohio.</p>
+        <p>See what care costs on your plan, before you book. Ohio only for now.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Product</h5>
           <a href="features.html">Features</a>
+          <a href="index.html#procedures">Procedures</a>
           <a href="insights.html">Insights</a>
-          <a href="https://app.vitsee.com/login">Sign In</a>
+          <a href="https://app.vitsee.com/login">Sign in</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
+          <a href="mailto:hello@vitsee.com">hello@vitsee.com</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="https://app.vitsee.com/privacy">Privacy Policy</a>
+          <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
+          <a href="https://app.vitsee.com/terms">Terms of Service</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 VitSee. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="https://app.vitsee.com/privacy">Privacy</a>
-        <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
-        <a href="https://app.vitsee.com/terms">Terms</a>
-      </div>
+      <span>Prices are estimates from insurers' published files. Confirm with your provider before you book.</span>
     </div>
   </div>
 </footer>

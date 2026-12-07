@@ -8,8 +8,9 @@
 <link rel="icon" type="image/png" href="assets/vitsee-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
 <!-- Google tag (gtag.js). Not loaded when the browser sends Global Privacy Control: the Privacy Policy
      (app.vitsee.com/privacy) promises this. -->
 <script>
@@ -26,49 +27,51 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="brand">
-      <img src="assets/vitsee-logo.png" alt="VitSee logo">
+    <a href="index.html" class="brand" aria-label="VitSee home">
+      <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
       <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
     </a>
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
+    <span class="area-badge" title="VitSee has prices for Ohio only for now">Ohio</span>
+    <nav class="main-nav" aria-label="Main">
       <a href="features.html">Features</a>
-      <a href="insights.html" class="active">Insights</a>
+      <a href="insights.html" class="active" aria-current="page">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
+      <div class="nav-mobile-actions">
+        <a href="https://app.vitsee.com/login" class="btn btn-ghost">Sign in</a>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent">Get started</a>
+      </div>
     </nav>
     <div class="header-actions">
-      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign In</a>
-      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get Started</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign in</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <section style="padding-bottom: 2rem;">
+  <div class="page-head center">
     <div class="wrap">
-      <div class="section-head center reveal">
-        <span class="section-label">Insights</span>
-        <h2>What the price data shows</h2>
-        <p>Our analysis of negotiated rates. These are the findings behind the product.</p>
-      </div>
+      <span class="section-label">Insights</span>
+      <h1>What the price data shows</h1>
+      <p class="lead">Our analysis of negotiated rates. These are the findings behind the product.</p>
     </div>
-  </section>
+  </div>
 
-  <section style="padding-top: 0;">
+  <section>
     <div class="wrap">
 
       <div class="insights-filter reveal">
         <a href="#" class="filter-pill active">All</a>
         <a href="#" class="filter-pill">Pricing</a>
-        <a href="#" class="filter-pill">Provider Quality</a>
         <a href="#" class="filter-pill">Plans</a>
       </div>
 
@@ -88,37 +91,6 @@
             </div>
           </div>
         </a>
-
-        <a href="insights/mri-price-variation.html" class="insight-card">
-          <div class="insight-card-media tone-blue">
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.1-2.8-2.8L7 14"/></svg>
-          </div>
-          <div class="insight-card-body">
-            <span class="insight-card-tag">Pricing</span>
-            <h3>We compared 40,000 MRI prices. The same scan can cost 8x more a few miles away.</h3>
-            <p>An analysis of negotiated rates across five metro areas shows price has almost no relationship to quality. Where you go matters more than what plan you have.</p>
-            <div class="insight-card-meta">
-              <span>Aug 2026</span>
-              <span>7 min read</span>
-            </div>
-          </div>
-        </a>
-
-        <div class="insight-card" style="cursor: default;">
-          <div class="insight-card-media tone-green">
-            <span class="insight-wip-badge">Work in progress</span>
-            <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-          </div>
-          <div class="insight-card-body">
-            <span class="insight-card-tag">Provider Quality</span>
-            <h3>Does a lower price mean worse care?</h3>
-            <p>What 12,000 provider outcome records say about negotiated price and readmission rates.</p>
-            <div class="insight-card-meta">
-              <span>Coming soon</span>
-              <span></span>
-            </div>
-          </div>
-        </div>
 
         <div class="insight-card" style="cursor: default;">
           <div class="insight-card-media tone-amber">
@@ -158,33 +130,37 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="index.html" class="brand">
-          <img src="assets/vitsee-logo.png" alt="VitSee logo">
+        <a href="index.html" class="brand" aria-label="VitSee home">
+          <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
           <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
         </a>
-        <p>See the price of care before you book. Now piloting in Ohio.</p>
+        <p>See what care costs on your plan, before you book. Ohio only for now.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Product</h5>
           <a href="features.html">Features</a>
+          <a href="index.html#procedures">Procedures</a>
           <a href="insights.html">Insights</a>
-          <a href="https://app.vitsee.com/login">Sign In</a>
+          <a href="https://app.vitsee.com/login">Sign in</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
+          <a href="mailto:hello@vitsee.com">hello@vitsee.com</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="https://app.vitsee.com/privacy">Privacy Policy</a>
+          <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
+          <a href="https://app.vitsee.com/terms">Terms of Service</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 VitSee. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="https://app.vitsee.com/privacy">Privacy</a>
-        <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
-        <a href="https://app.vitsee.com/terms">Terms</a>
-      </div>
+      <span>Prices are estimates from insurers' published files. Confirm with your provider before you book.</span>
     </div>
   </div>
 </footer>

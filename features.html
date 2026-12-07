@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Features | VitSee</title>
-<meta name="description" content="What VitSee does: compare prices at Ohio hospitals, surgery centers and doctors, estimate what you would pay, and ask questions in plain English.">
+<meta name="description" content="How VitSee works out what care costs: Find care in plain words, typical prices by setting with Medicare as a yardstick, every Ohio facility cheapest first, your estimated share, and an assistant that can check a bill.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" href="assets/vitsee-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
 <!-- Google tag (gtag.js). Not loaded when the browser sends Global Privacy Control: the Privacy Policy
      (app.vitsee.com/privacy) promises this. -->
 <script>
@@ -26,175 +27,447 @@
 </script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="index.html" class="brand">
-      <img src="assets/vitsee-logo.png" alt="VitSee logo">
+    <a href="index.html" class="brand" aria-label="VitSee home">
+      <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
       <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
     </a>
-    <nav class="main-nav">
-      <a href="index.html">Home</a>
-      <a href="features.html" class="active">Features</a>
+    <span class="area-badge" title="VitSee has prices for Ohio only for now">Ohio</span>
+    <nav class="main-nav" aria-label="Main">
+      <a href="features.html" class="active" aria-current="page">Features</a>
       <a href="insights.html">Insights</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
+      <div class="nav-mobile-actions">
+        <a href="https://app.vitsee.com/login" class="btn btn-ghost">Sign in</a>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent">Get started</a>
+      </div>
     </nav>
     <div class="header-actions">
-      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign In</a>
-      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get Started</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign in</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get started</a>
     </div>
-    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
 </header>
 
-<main>
+<main id="main">
 
-  <section style="padding-bottom: 2rem;">
+  <div class="page-head">
+    <div class="wrap">
+      <span class="section-label">Features</span>
+      <h1>How VitSee works out what care will cost you</h1>
+      <p class="lead">VitSee puts your plan's negotiated rates, Medicare's payment rates and your own deductible on one page. Here is what you'll find in the app, and what each number means.</p>
+    </div>
+  </div>
+
+  <nav class="subnav" aria-label="On this page">
+    <div class="wrap">
+      <a href="#find-care">Find care</a>
+      <a href="#settings">Cost by setting</a>
+      <a href="#providers">Provider list</a>
+      <a href="#you-pay">You pay</a>
+      <a href="#not-included">What's not included</a>
+      <a href="#assistant">Assistant</a>
+      <a href="#help">Help</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#data">Where prices come from</a>
+    </div>
+  </nav>
+
+  <section class="feature-rows">
+    <div class="wrap">
+
+      <!-- Find care -->
+      <div class="feature-row" id="find-care">
+        <div class="reveal">
+          <span class="section-label">Find care</span>
+          <h2>Start from what you need, in your own words.</h2>
+          <p>Pick from common care, grouped the way people think about it: checkups and screening, scans, bones and joints, digestive, eyes, surgery, sleep, and pain and spine. Or type what you need. VitSee matches everyday words like "torn meniscus", "tkr" or "heartburn" to the right procedure.</p>
+          <ul class="ticks">
+            <li>19 common procedures priced as a whole visit, from the facility to the surgeon</li>
+            <li>Hundreds more procedures and tests, by name or billing code</li>
+            <li>Mark a service Required, and only facilities that price it are listed</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="panel" aria-hidden="true">
+            <p class="panel-h">What care do you need?</p>
+            <div class="area-chips">
+              <span class="area-chip on"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9Z"/></svg>Popular</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/><path d="M3.2 12H9l1-2 2 4.5 1.5-3.5H20.8"/></svg>Checkups and screening</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>Scans</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg>Bones and joints</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h8a3.5 3.5 0 0 1 0 7H9a3.5 3.5 0 0 0 0 7h11"/><circle cx="20" cy="20" r="0.6"/></svg>Digestive</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>Eyes</span>
+              <span class="area-chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>Sleep</span>
+            </div>
+            <div class="tile-grid" style="margin-top:1rem">
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/><path d="M3.2 12H9l1-2 2 4.5 1.5-3.5H20.8"/></svg></span>Colonoscopy screening</div>
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/><path d="M3.2 12H9l1-2 2 4.5 1.5-3.5H20.8"/></svg></span>Screening mammogram</div>
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span>Cataract surgery</div>
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg></span>MRI of the lower back</div>
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg></span>Knee replacement</div>
+              <div class="tile"><span class="care-ico"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg></span>Hip replacement</div>
+            </div>
+            <p class="panel-h">Or search</p>
+            <div class="mini-search">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              heartburn<span class="caret"></span>
+            </div>
+            <div class="mini-suggest">
+              <div class="group">Common care</div>
+              <div class="hit">Upper GI Endoscopy (EGD)<small>Digestive &middot; priced as a whole visit</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cost by setting -->
+      <div class="feature-row reverse" id="settings">
+        <div class="reveal">
+          <span class="section-label">Cost by setting</span>
+          <h2>See the typical price, and how far it ranges.</h2>
+          <p>For each type of facility, VitSee shows the typical price (the middle one, so a few extreme prices can't skew it), the range from lowest to highest, and the band where half of all prices fall. An amber marker shows what Medicare pays for the same service, so you can tell a high price from a fair one.</p>
+          <ul class="ticks">
+            <li>"vs Medicare" shows each typical price as a multiple of Medicare's</li>
+            <li>A setting with fewer than 5 facilities is marked "few", since its typical price is only a hint</li>
+            <li>When prices vary more between facilities than between types of facility, the page tells you</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="panel" role="img" aria-label="Illustration of the Typical cost by setting chart for a knee arthroscopy: surgery centers typically $2,140, 1.9 times Medicare; acute care hospitals typically $4,980, 3.1 times Medicare; critical access hospitals $3,450, marked few.">
+            <div aria-hidden="true">
+              <p class="psum-head">A knee arthroscopy typically costs <em>$2,140</em> at a surgery center or <em>$4,980</em> at an acute care hospital, before insurance.</p>
+              <div class="psum-title"><span>Typical cost by setting</span><span></span><span>Typical</span><span>vs Medicare</span></div>
+              <div class="psum-row">
+                <span class="lbl"><span class="kind kind-asc">Surgery center</span><small>(32)</small></span>
+                <div class="range" style="--lo:13.1%; --q1:17.6%; --med:21.4%; --q3:28.8%; --hi:50.2%; --mc:11.3%"><span class="range-span"></span><span class="range-mid"></span><span class="range-med"></span><span class="range-mc"></span></div>
+                <span class="typ">$2,140</span><span class="vs">1.9&times;</span>
+              </div>
+              <div class="psum-row">
+                <span class="lbl"><span class="kind kind-hosp">Acute care hospital</span><small>(18)</small></span>
+                <div class="range" style="--lo:22.5%; --q1:36%; --med:49.8%; --q3:63%; --hi:94%; --mc:16.1%"><span class="range-span"></span><span class="range-mid"></span><span class="range-med"></span><span class="range-mc"></span></div>
+                <span class="typ">$4,980</span><span class="vs">3.1&times;</span>
+              </div>
+              <div class="psum-row is-few">
+                <span class="lbl"><span class="kind kind-cah">Critical access</span><small>(3)</small><span class="tag-few">few</span></span>
+                <div class="range" style="--lo:31%; --q1:33%; --med:34.5%; --q3:39%; --hi:42%; --mc:16.1%"><span class="range-span"></span><span class="range-mid"></span><span class="range-med"></span><span class="range-mc"></span></div>
+                <span class="typ">$3,450</span><span class="vs">2.1&times;</span>
+              </div>
+              <div class="legend">
+                <span><i class="lg-span"></i>Lowest to highest</span>
+                <span><i class="lg-mid"></i>Half of prices fall here</span>
+                <span><i class="lg-med"></i>Typical</span>
+                <span><i class="lg-mc"></i>Medicare</span>
+              </div>
+              <div class="insight-line">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg>
+                <span>Prices vary more between facilities of the same type than between types. Compare named facilities if you can.</span>
+              </div>
+            </div>
+          </div>
+          <p class="panel-cap">Illustration: the chart as the app draws it. Figures are made up for the example.</p>
+        </div>
+      </div>
+
+      <!-- Provider list -->
+      <div class="feature-row" id="providers">
+        <div class="reveal">
+          <span class="section-label">Provider list</span>
+          <h2>Every facility, cheapest first.</h2>
+          <p>Each card leads with the total: the facility's own negotiated rate plus the plan's typical doctor's rate, with both parts shown. Your estimated share sits beneath it. Open a card to see what's in the price and what isn't, or tick two and compare them side by side.</p>
+          <ul class="ticks">
+            <li>Filter by hospital, surgery center or critical access hospital, with a count for each</li>
+            <li>Narrow the list by city or by provider name</li>
+            <li>See a price that looks wrong? Report it from the provider's details</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="panel on-ground" role="img" aria-label="Drawing of the provider list for a diagnostic colonoscopy on Anthem Blue Access, with two facilities ticked to compare.">
+            <div aria-hidden="true">
+              <div class="fchips">
+                <span class="fchip on">All types</span>
+                <span class="fchip">Surgery center</span>
+                <span class="fchip">Acute care hospital</span>
+                <span class="fchip">City</span>
+                <span class="fchip">Provider name</span>
+              </div>
+              <div class="pcard is-best">
+                <div>
+                  <div class="pcard-name"><span class="pcard-check on"></span> Surgicenter Ltd</div>
+                  <div class="pcard-meta"><span class="kind kind-asc">Surgery center</span> Newark</div>
+                  <div class="pcard-parts">Facility $600 + doctor $247</div>
+                </div>
+                <div><div class="pcard-total">$847</div><div class="pcard-pay">You pay <b>$847</b></div></div>
+              </div>
+              <div class="pcard">
+                <div>
+                  <div class="pcard-name"><span class="pcard-check"></span> Central Ohio Endoscopy</div>
+                  <div class="pcard-meta"><span class="kind kind-asc">Surgery center</span> Dublin</div>
+                  <div class="pcard-parts">Facility $965 + doctor $247</div>
+                </div>
+                <div><div class="pcard-total">$1,212</div><div class="pcard-pay">You pay <b>$1,212</b></div></div>
+              </div>
+              <div class="pcard">
+                <div>
+                  <div class="pcard-name"><span class="pcard-check on"></span> Adena Health System</div>
+                  <div class="pcard-meta"><span class="kind kind-hosp">Hospital</span> Chillicothe</div>
+                  <div class="pcard-parts">Facility $4,433 + doctor $247</div>
+                </div>
+                <div><div class="pcard-total">$4,680</div><div class="pcard-pay">You pay <b>$2,136</b></div></div>
+              </div>
+              <div class="compare-bar"><span>2 selected</span><span class="btn">Compare side by side</span></div>
+              <div class="drawer-peek">
+                <h4>Surgicenter Ltd &middot; what's in the price</h4>
+                <div class="mini-row"><span>Facility (this facility's own rate)</span><b>$600</b></div>
+                <div class="mini-row"><span>Doctor (the plan's typical rate)</span><b>$247</b></div>
+                <div class="mini-row"><span>Not included: pathology, if tissue is removed</span><b>Billed by a lab</b></div>
+                <span class="report"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/></svg>Report a wrong price</span>
+              </div>
+            </div>
+          </div>
+          <p class="panel-cap">Prices from Anthem Blue Access's July 2026 file. "You pay" assumes $1,500 of deductible left and 20% coinsurance.</p>
+        </div>
+      </div>
+
+      <!-- You pay -->
+      <div class="feature-row reverse" id="you-pay">
+        <div class="reveal">
+          <span class="section-label">You pay</span>
+          <h2>An estimate of your share, from your own plan.</h2>
+          <p>Add your plan's deductible, coinsurance and out-of-pocket maximum on My plan, plus what you've already paid this year. VitSee then estimates your share of every price: everything until the deductible is met, then your coinsurance, and never more than your out-of-pocket maximum.</p>
+          <ul class="ticks">
+            <li>If your coinsurance is missing, VitSee assumes 20% and tells you so</li>
+            <li>If your deductible is unknown, it shows no estimate at all, because a guess would mislead you</li>
+            <li>A screening mammogram counts as preventive care, at $0 to you</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="panel" role="img" aria-label="Worked example: a $4,680 colonoscopy with $1,500 of deductible left and 20% coinsurance comes to about $2,136.">
+            <div aria-hidden="true">
+              <div class="calc-row head"><span>Adena Health System &middot; diagnostic colonoscopy</span><b>$4,680</b></div>
+              <div class="calc-row"><span>1. Deductible left to meet<small>You pay all of this first</small></span><b>$1,500</b></div>
+              <div class="calc-row"><span>2. Your 20% coinsurance on the rest<small>20% of $3,180</small></span><b>$636</b></div>
+              <div class="calc-row"><span>3. Out-of-pocket maximum<small>$4,500 left this year, not reached</small></span><b>No cap</b></div>
+              <div class="calc-total"><span>You'd pay about</span><b>$2,136</b></div>
+              <p class="calc-note">At Surgicenter Ltd ($847), the whole price falls within your deductible, so you'd pay $847. Each "You pay" figure treats that service as the only care you'll have this year, so don't add them together.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- What's not included -->
+  <section class="band" id="not-included">
     <div class="wrap">
       <div class="section-head center reveal">
-        <span class="section-label">Features</span>
-        <h2>What VitSee does</h2>
-        <p>VitSee puts your plan's negotiated rates, Medicare's payment rates and your own deductible in one place, so you can see a price before the bill arrives.</p>
+        <span class="section-label">What's not included</span>
+        <h2>Totals that say what they leave out</h2>
+        <p>A price that hides its gaps leads you to the wrong choice. Every search carries notes about what its total covers. These are the ones you'll see.</p>
+      </div>
+      <div class="notes-grid">
+        <div class="note-card reveal">
+          <span class="note-tag">Billed by the unit</span>
+          <h3>Anesthesia and therapy</h3>
+          <p>Anesthesia and physical therapy are billed per unit of time. VitSee shows the rate per unit beside the total and keeps it out of the sum, so the total never looks more complete than it is.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag">Inpatient stays</span>
+          <h3>Knee and hip replacements</h3>
+          <p>These are often done as a hospital stay, which plans pay in a different way. Their totals cover the outpatient route only, and the page says so up front.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag">Billed by someone else</span>
+          <h3>Pathology, X-rays, eye measurements</h3>
+          <p>A lab bills for a removed polyp, an imaging center for a pre-op X-ray, and your surgeon's practice for the eye measurement before cataract surgery. The page names each one.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">If something is found</span>
+          <h3>Polyp removal or biopsy</h3>
+          <p>A colonoscopy or upper endoscopy can turn into a polyp removal or a biopsy. VitSee shows that procedure's typical price beside the main one, kept separate.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">No facility prices</span>
+          <h3>When a plan's files are silent</h3>
+          <p>Some plans publish no facility price for a procedure. VitSee says so in plain words and shows Medicare's price as a yardstick. A doctor's fee alone would understate the bill, so it's never shown as the cost.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">Data errors</span>
+          <h3>Obvious mistakes are set aside</h3>
+          <p>Rate files contain placeholder and mistyped values. A rate far below what Medicare pays is treated as an error, left out, and counted on the page. A hospital listed several times at one price counts once.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Feature row 1: Browse Services -->
-  <section style="padding-top: 0; padding-bottom: 0;">
+  <section class="feature-rows">
     <div class="wrap">
 
-      <div class="feature-row reveal">
-        <div>
-          <span class="feature-row-tag">Browse Services</span>
-          <h3>Search for a procedure. Compare prices at Ohio facilities.</h3>
-          <p>Type a procedure, from an MRI to a knee replacement, or pick a common visit. VitSee finds the matching billing codes and shows the price your plan has agreed with each hospital, surgery center and doctor.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Search in everyday words</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Prices taken from your insurer's published rate files</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Narrow the list by type of facility or by name</li>
+      <!-- Assistant -->
+      <div class="feature-row" id="assistant">
+        <div class="reveal">
+          <span class="section-label">Assistant</span>
+          <h2>Ask a question. Check a bill.</h2>
+          <p>The assistant works from the same prices as Find care, with your plan's terms. Ask what a procedure would cost you, which facilities near you charge least, or whether a line on a bill matches your plan's rate. It sticks to costs and coverage. For anything medical it points you to your doctor, and in an emergency, to 911.</p>
+          <ul class="ticks">
+            <li>Checks each line of a bill against your plan's rate and Medicare's, like for like</li>
+            <li>Save a conversation to pick it up later, or delete your chat history whenever you like</li>
+            <li>Rate any reply with a thumbs up or down</li>
           </ul>
         </div>
-        <div class="feature-row-media">
-          <div class="mock-list" style="width:100%;">
-            <div class="mock-pill-row">
-              <span class="mock-pill">MRI - Knee</span>
-              <span class="mock-pill">Your plan</span>
-              <span class="mock-pill">Surgery center</span>
-            </div>
-            <div class="mock-bar" style="width: 100%;"></div>
-            <div class="mock-bar" style="width: 85%;"></div>
-            <div class="mock-bar" style="width: 92%;"></div>
-            <div class="mock-bar" style="width: 70%;"></div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Feature row 2: Cost-Optimal Providers -->
-      <div class="feature-row reverse reveal">
-        <div>
-          <span class="feature-row-tag">Typical Prices and Ranges</span>
-          <h3>See what your choice of facility is worth.</h3>
-          <p>VitSee shows the typical price in a hospital, a surgery center and a doctor's office, the range in each, and what Medicare pays for the same service. The range within one type of facility can be wide, so the facility you pick can matter a lot.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Typical price and range for each type of facility</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Medicare's payment shown for comparison</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Whole-visit totals for common procedures, like a knee replacement</li>
-          </ul>
-        </div>
-        <div class="feature-row-media">
-          <div style="width:100%;">
-            <div class="compare-row best" style="border-bottom:1px solid var(--border-color); margin:0; padding: 0.875rem 0;">
-              <div>
-                <div class="compare-name">Surgery center</div>
-                <div class="compare-meta">Typical price (example)</div>
+        <div class="reveal">
+          <div class="panel" aria-hidden="true">
+            <div class="chat">
+              <div class="bubble user">I got a bill for a colonoscopy: $2,950 from the hospital and $410 from the doctor. Is that right?</div>
+              <div class="bubble bot">Let's compare each line with your plan's rates at that hospital.
+                <ul>
+                  <li>Hospital: billed <b>$2,950</b>. Your plan's rate there is <b>$1,180</b>.</li>
+                  <li>Doctor: billed <b>$410</b>. Your plan's typical rate is <b>$247</b>.</li>
+                </ul>
+                Bills often show the full charge before your plan's discount. Check the "allowed amount" on your Explanation of Benefits. It should be close to these rates.</div>
+              <div class="chat-foot">
+                <span class="thumbs"><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg></span><span><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg></span></span>
+                <span class="save"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>Save conversation</span>
               </div>
-              <div class="compare-price">$720</div>
-            </div>
-            <div class="compare-row" style="padding: 0.875rem 0;">
-              <div>
-                <div class="compare-name">Hospital outpatient</div>
-                <div class="compare-meta">Typical price (example)</div>
-              </div>
-              <div class="compare-price">$1,840</div>
-            </div>
-            <div class="compare-row" style="padding: 0.875rem 0; border-bottom:none;">
-              <div>
-                <div class="compare-name">Medicare payment</div>
-                <div class="compare-meta">For comparison (example)</div>
-              </div>
-              <div class="compare-price">$610</div>
+              <p class="chat-disclaimer">Answers cover costs and coverage, not medical advice. In an emergency, call 911.</p>
             </div>
           </div>
+          <p class="panel-cap">Example conversation. Figures are for illustration.</p>
         </div>
       </div>
 
-      <!-- Feature row 3: Out-of-Pocket Estimates -->
-      <div class="feature-row reveal">
-        <div>
-          <span class="feature-row-tag">Out-of-Pocket Estimates</span>
-          <h3>Estimate what you would pay.</h3>
-          <p>Enter your plan's deductible, coinsurance and out-of-pocket maximum, and how much of each you have used this year. VitSee works out an estimate for each price. It is an estimate: it leaves out copays, and your insurer's decision on the claim can differ.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Uses the terms you enter for your plan</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Counts what you have already paid this year</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Says so when it has to assume something, like 20% coinsurance</li>
+      <!-- Help -->
+      <div class="feature-row reverse" id="help">
+        <div class="reveal">
+          <span class="section-label">Help and feedback</span>
+          <h2>Explanations right where the numbers are.</h2>
+          <p>Tap the &#9432; beside a figure for a short explanation, or open the help panel for seven plain-English guides. Something looks wrong, or there's a procedure you can't find? The Feedback button is at the top of every page in the app, and it comes straight to us.</p>
+          <ul class="ticks">
+            <li>Help opens at the topic for the page you're on</li>
+            <li>Feedback can include what you're looking at, only if you tick the box</li>
+            <li>"Report a wrong price" on any provider comes straight to our team</li>
           </ul>
         </div>
-        <div class="feature-row-media">
-          <div class="savings-card" style="border:none; box-shadow:none; padding:0; width:100%;">
-            <div class="savings-card-header">
-              <h3>What you would pay</h3>
-              <span class="savings-pill">Example</span>
+        <div class="reveal">
+          <div class="panel" aria-hidden="true">
+            <div class="tip-demo">
+              <span class="tip-num">3.1&times; <i class="tip-i">i</i></span>
+              <span class="tip-bubble">How the plan's typical price compares with Medicare's. 3.1&times; means three times Medicare's price.</span>
             </div>
-            <div class="compare-row">
-              <div class="compare-name">Price at this facility</div>
-              <div class="compare-meta" style="font-weight:600;">$720</div>
-            </div>
-            <div class="compare-row">
-              <div class="compare-name">Deductible left to pay</div>
-              <div class="compare-meta" style="font-weight:600;">$300</div>
-            </div>
-            <div class="compare-row best">
-              <div class="compare-name">You would pay about</div>
-              <div class="compare-price">$384</div>
-            </div>
+            <p class="panel-h">Help topics</p>
+            <ul class="help-list">
+              <li>Reading your results<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>Typical totals and ranges<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>What "You pay" means<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>The Medicare reference<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>Services billed by the unit<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>What isn't included<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+              <li>Where the prices come from, and their limits<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></li>
+            </ul>
           </div>
         </div>
       </div>
 
-      <!-- Feature row 4: AI Assistant -->
-      <div class="feature-row reverse reveal">
-        <div>
-          <span class="feature-row-tag">AI Assistant</span>
-          <h3>Ask a question in plain English.</h3>
-          <p>Not sure what to search for? Describe what you need. The assistant looks up prices for your plan and explains them. It can also compare a bill you received with the prices on file. It is an AI, so check anything important with your insurer or provider.</p>
-          <ul>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Ask in everyday words</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Explains where each number comes from</li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Checks a bill against negotiated prices and Medicare</li>
-          </ul>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="night" id="privacy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">Privacy</span>
+        <h2>What you look up is health information. We treat it that way.</h2>
+        <p>Before you use VitSee, we ask for your consent to use your health information, separately from the Terms. Here is what that consent covers, and what it never will.</p>
+      </div>
+      <div class="privacy-grid reveal">
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <h3>Never sold or shared for ads</h3>
+          <p>We don't sell your information, share it for advertising or give it to data brokers.</p>
         </div>
-        <div class="feature-row-media">
-          <div style="display:flex; flex-direction:column; gap:0.75rem; width:100%;">
-            <div class="mock-chat-bubble user">What would a colonoscopy cost me on my plan?</div>
-            <div class="mock-chat-bubble">Here are the typical prices for your plan at surgery centers and at hospitals, with the range for each. Do you want an estimate of what you would pay with your deductible?</div>
-          </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68M6.61 6.61A13.53 13.53 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61M2 2l20 20"/></svg></span>
+          <h3>No trackers in the app</h3>
+          <p>Google Analytics counts visits to this website only, and stays off when your browser sends Global Privacy Control. The app doesn't use it.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+          <h3>Searches stay off your account</h3>
+          <p>What you search for is used to answer that search. It isn't saved to your account.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <h3>Your email stays with us</h3>
+          <p>The assistant runs on Claude, made by Anthropic. Anthropic never receives your email address and doesn't train its models on your chats.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3>Chats expire</h3>
+          <p>Chats are deleted 180 days after the last message, or sooner if you delete them. Saving a conversation is always your choice.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></svg></span>
+          <h3>One button deletes it all</h3>
+          <p>"Delete all my data" on My plan removes your profile, plan details, chats and linked feedback, and withdraws your consent. You can also turn off usage analytics there.</p>
         </div>
       </div>
+      <div class="privacy-links reveal">
+        <a href="https://app.vitsee.com/privacy">Privacy Policy &rarr;</a>
+        <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy Policy &rarr;</a>
+        <a href="https://app.vitsee.com/terms">Terms of Service &rarr;</a>
+      </div>
+    </div>
+  </section>
 
+  <!-- Data sources -->
+  <section id="data">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="section-label">Where prices come from</span>
+        <h2>Six Ohio plans, three insurers, and Medicare</h2>
+        <p>Insurers must publish the rates they've negotiated with every provider in their network. VitSee reads those files for the plans below, along with Medicare's published payment schedules. Files lag behind new contracts, so confirm the price with the provider before you book.</p>
+      </div>
+      <div class="sources-grid reveal">
+        <div class="source-card">
+          <h3>Anthem Blue Cross and Blue Shield</h3>
+          <p class="count">2 plans</p>
+          <ul><li>Blue Access PPO</li><li>Blue HPN HMO</li></ul>
+        </div>
+        <div class="source-card">
+          <h3>Medical Mutual</h3>
+          <p class="count">1 plan</p>
+          <ul><li>SuperMed Plus</li></ul>
+        </div>
+        <div class="source-card">
+          <h3>UnitedHealthcare</h3>
+          <p class="count">3 plans</p>
+          <ul><li>Choice-Plus</li><li>Choice-Plus PS1-50</li><li>Navigate-Plus</li></ul>
+        </div>
+        <div class="source-card medicare">
+          <h3>Medicare</h3>
+          <p class="count">The yardstick</p>
+          <ul><li>Physician fee schedule</li><li>Hospital outpatient payment rates</li><li>Surgery center payment rates</li></ul>
+        </div>
+      </div>
+      <p class="care-note reveal">VitSee covers Ohio only for now. Looking for your plan or your state? <a href="contact.html">Tell us which one</a>, and we'll know where to go next.</p>
     </div>
   </section>
 
   <!-- Closing CTA -->
-  <section>
+  <section style="padding-top:0">
     <div class="wrap">
       <div class="cta-banner reveal">
-        <h2>Ready to see the prices for your plan?</h2>
-        <p>Sign in and compare prices at Ohio facilities. VitSee is piloting in Ohio.</p>
-        <a href="https://app.vitsee.com/login" class="btn btn-accent btn-lg">Get Started Free</a>
+        <h2>Ready to see the prices on your plan?</h2>
+        <p>Create a free account, add your plan and compare Ohio facilities in a few minutes.</p>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent btn-lg">Get started free</a>
       </div>
     </div>
   </section>
@@ -205,33 +478,37 @@
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a href="index.html" class="brand">
-          <img src="assets/vitsee-logo.png" alt="VitSee logo">
+        <a href="index.html" class="brand" aria-label="VitSee home">
+          <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
           <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
         </a>
-        <p>See the price of care before you book. Now piloting in Ohio.</p>
+        <p>See what care costs on your plan, before you book. Ohio only for now.</p>
       </div>
       <div class="footer-cols">
         <div class="footer-col">
           <h5>Product</h5>
           <a href="features.html">Features</a>
+          <a href="index.html#procedures">Procedures</a>
           <a href="insights.html">Insights</a>
-          <a href="https://app.vitsee.com/login">Sign In</a>
+          <a href="https://app.vitsee.com/login">Sign in</a>
         </div>
         <div class="footer-col">
           <h5>Company</h5>
           <a href="about.html">About</a>
           <a href="contact.html">Contact</a>
+          <a href="mailto:hello@vitsee.com">hello@vitsee.com</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="https://app.vitsee.com/privacy">Privacy Policy</a>
+          <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
+          <a href="https://app.vitsee.com/terms">Terms of Service</a>
         </div>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 VitSee. All rights reserved.</span>
-      <div class="footer-bottom-links">
-        <a href="https://app.vitsee.com/privacy">Privacy</a>
-        <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
-        <a href="https://app.vitsee.com/terms">Terms</a>
-      </div>
+      <span>Prices are estimates from insurers' published files. Confirm with your provider before you book.</span>
     </div>
   </div>
 </footer>
