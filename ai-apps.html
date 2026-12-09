@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Use VitSee in your AI app | VitSee</title>
+<meta name="description" content="Connect VitSee to Claude, ChatGPT or another AI app that supports connectors, and ask about Ohio prices on your plan right in the chat.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta property="og:title" content="Use VitSee in your AI app">
+<meta property="og:description" content="Add VitSee as a connector in Claude, ChatGPT or another AI app, and ask what care costs in Ohio on your plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.vitsee.com/ai-apps.html">
+<link rel="icon" type="image/png" href="assets/vitsee-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+<!-- Google tag (gtag.js). Not loaded when the browser sends Global Privacy Control: the Privacy Policy
+     (app.vitsee.com/privacy) promises this. -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!navigator.globalPrivacyControl) {
+    var ga = document.createElement('script');
+    ga.async = true;
+    ga.src = 'https://www.googletagmanager.com/gtag/js?id=G-389RD2V3CB';
+    document.head.appendChild(ga);
+    gtag('js', new Date());
+    gtag('config', 'G-389RD2V3CB');
+  }
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand" aria-label="VitSee home">
+      <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
+      <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
+    </a>
+    <span class="area-badge" title="VitSee has prices for Ohio only for now">Ohio</span>
+    <nav class="main-nav" aria-label="Main">
+      <a href="features.html">Features</a>
+      <a href="ai-apps.html" class="active" aria-current="page">AI apps</a>
+      <a href="insights.html">Insights</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <div class="nav-mobile-actions">
+        <a href="https://app.vitsee.com/login" class="btn btn-ghost">Sign in</a>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent">Get started</a>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a href="https://app.vitsee.com/login" class="btn btn-ghost btn-sm">Sign in</a>
+      <a href="https://app.vitsee.com/login" class="btn btn-accent btn-sm">Get started</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="page-head">
+    <div class="wrap">
+      <span class="section-label">AI apps</span>
+      <h1>Use VitSee's prices in your AI app</h1>
+      <p class="lead">Already use Claude, ChatGPT or another AI app? Add VitSee as a connector, and when you ask what care costs in Ohio, the app looks up the prices in VitSee for you.</p>
+    </div>
+  </div>
+
+  <section class="feature-rows">
+    <div class="wrap">
+
+      <!-- What you can ask -->
+      <div class="feature-row" id="ask">
+        <div class="reveal">
+          <span class="section-label">What you can ask</span>
+          <h2>Ask in your own words, get VitSee's prices.</h2>
+          <p>The connector gives your AI app the same prices you see in Find care: your plan's negotiated rates from the insurers' own files, and Medicare's payment rates for comparison. Ask a question the way you normally would, and the app looks up what it needs.</p>
+          <ul class="ticks">
+            <li>Every Ohio facility's price for a procedure on your plan, cheapest first</li>
+            <li>Typical prices at hospitals and surgery centers, compared with Medicare's</li>
+            <li>Common care priced as a whole visit, such as a knee replacement or cataract surgery</li>
+            <li>The lines on a bill checked against your plan's rate and Medicare's</li>
+            <li>Procedures found from everyday words or a billing code</li>
+          </ul>
+        </div>
+        <div class="reveal">
+          <div class="panel" aria-hidden="true">
+            <div class="chat">
+              <div class="bubble user">I'm on Anthem Blue Access in Ohio. Where is a diagnostic colonoscopy cheapest?</div>
+              <span class="tool-chip"><img src="assets/vitsee-logo.png" alt="" width="14" height="14">Looked up prices in VitSee</span>
+              <div class="bubble bot">On Anthem Blue Access, 20 Ohio facilities have a price. The cheapest:
+                <ul>
+                  <li>Surgicenter Ltd, Newark: <b>$847</b></li>
+                  <li>Central Ohio Endoscopy, Dublin: <b>$1,212</b></li>
+                </ul>
+                The most expensive is Adena Health System in Chillicothe at <b>$4,680</b>. Each total is the facility's rate plus the plan's typical doctor's rate. Medicare pays <b>$672</b> for the same procedure. Confirm the price with the facility before you book.</div>
+            </div>
+          </div>
+          <p class="panel-cap">Example conversation. Prices from Anthem Blue Access's July 2026 file.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Set it up -->
+  <section class="band" id="set-up">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="section-label">Set it up</span>
+        <h2>Three steps to connect</h2>
+        <p>It takes a couple of minutes, and you only do it once. The connector is free.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step-number">Step 1</span>
+          <h3>Create your VitSee account</h3>
+          <p>Sign up at VitSee and agree to the Terms. The connector only answers for members who have agreed.</p>
+          <div class="step-ui">
+            <a href="https://app.vitsee.com/login" class="btn btn-ghost">Create a free account</a>
+          </div>
+        </div>
+        <div class="step reveal">
+          <span class="step-number">Step 2</span>
+          <h3>Add VitSee to your AI app</h3>
+          <p>In your AI app's settings, add a custom connector and paste in this address. You can name it VitSee.</p>
+          <div class="step-ui">
+            <div class="url-box">
+              <code id="connector-url">https://api.vitsee.com/mcp</code>
+              <button type="button" class="copy-btn" data-copy="#connector-url" hidden>Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="step reveal">
+          <span class="step-number">Step 3</span>
+          <h3>Sign in and approve</h3>
+          <p>Your app opens a VitSee page. Sign in with your VitSee email and password or with Google, check what the app will be able to do, and approve it.</p>
+          <div class="step-ui" aria-hidden="true">
+            <div class="mini">
+              <p class="consent-h">Allow your app to use VitSee?</p>
+              <div class="mini-row"><span>Can look up</span><b>Procedures, plans and prices</b></div>
+              <div class="mini-row"><span>Can't see</span><b>Your saved plan or chats</b></div>
+              <div class="consent-btns"><span class="btn btn-ghost btn-sm">Deny</span><span class="btn btn-accent btn-sm">Approve</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="app-notes reveal">
+        <div>
+          <h3>In Claude</h3>
+          <p>Open Settings, then Connectors, and choose Add custom connector. Paste the address above, then select Connect to sign in.</p>
+        </div>
+        <div>
+          <h3>In other AI apps</h3>
+          <p>Apps that support remote MCP connectors should work too. Look for connectors in your app's settings. Menu names change from time to time, so if you can't find it, <a href="contact.html">ask us</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What it doesn't do -->
+  <section id="limits">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="section-label">Good to know</span>
+        <h2>What the connector doesn't do</h2>
+        <p>Your AI app gets prices from VitSee and writes the answer itself. A few things stay in the VitSee app.</p>
+      </div>
+      <div class="notes-grid">
+        <div class="note-card reveal">
+          <span class="note-tag info">Stays in VitSee</span>
+          <h3>No "You pay" estimate</h3>
+          <p>Your estimated share needs your deductible and coinsurance, and those stay in your VitSee account. For an estimate of what you would pay, use Find care or the assistant in the app.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">Ohio only</span>
+          <h3>Ohio prices for now</h3>
+          <p>VitSee has prices for six Ohio plans from Anthem, Medical Mutual and UnitedHealthcare. Ask about another state and VitSee has no prices to give yet.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag">Not medical advice</span>
+          <h3>Costs and coverage only</h3>
+          <p>VitSee's prices don't tell you which care you need. Ask your doctor about that. In an emergency, call 911.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">Your AI app answers</span>
+          <h3>The app writes the reply</h3>
+          <p>VitSee supplies the prices, and your AI app decides how to word its answer. AI apps can make mistakes, so check anything important in VitSee.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">Estimates</span>
+          <h3>Confirm before you book</h3>
+          <p>Prices come from the rate files insurers publish, and those lag behind new contracts. Confirm the price with the provider before you book.</p>
+        </div>
+        <div class="note-card reveal">
+          <span class="note-tag info">Fair use</span>
+          <h3>Limits per member</h3>
+          <p>To keep the service quick for everyone, each member can make a set number of lookups a minute and a day. Everyday questions stay well within them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy -->
+  <section class="night" id="privacy">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="section-label">Privacy</span>
+        <h2>What VitSee sees, and what your app gets</h2>
+        <p>Connecting an AI app doesn't open your VitSee account to it. Here is what passes between them.</p>
+      </div>
+      <div class="privacy-grid reveal">
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+          <h3>Your app gets prices only</h3>
+          <p>Prices, plan details and Medicare rates. It can't see your saved plan, what you've paid this year, your chats with VitSee's assistant or anything else in your account.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+          <h3>Lookups stay off your account</h3>
+          <p>VitSee receives the procedures, plans and places your app looks up, and uses them to answer. They aren't saved to your account.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+          <h3>Your conversation stays with your app</h3>
+          <p>VitSee receives the lookups, not the conversation. Your chat stays with the company that runs your AI app, under that company's terms and privacy policy.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span>
+          <h3>Usage counts you can turn off</h3>
+          <p>We count which kind of lookup was made, whether it worked and roughly how long it took, under the same code as your other usage analytics. Turn it off on My plan.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+          <h3>You approve each app</h3>
+          <p>No app can connect until you sign in on VitSee's own page and approve it. The page tells you what the app will and won't be able to do.</p>
+        </div>
+        <div class="privacy-item">
+          <span class="privacy-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.36 6.64a9 9 0 1 1-12.73 0M12 2v10"/></svg></span>
+          <h3>Disconnect any time</h3>
+          <p>Remove VitSee from your app's connectors whenever you like. Your VitSee account and its data stay as they are.</p>
+        </div>
+      </div>
+      <div class="privacy-links reveal">
+        <a href="https://app.vitsee.com/privacy">Privacy Policy &rarr;</a>
+        <a href="https://app.vitsee.com/terms">Terms of Service &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta-banner reveal">
+        <h2>Start with a free VitSee account.</h2>
+        <p>Create your account, agree to the Terms, then add VitSee to your AI app. You can use the VitSee app too, with an estimate of what you would pay.</p>
+        <a href="https://app.vitsee.com/login" class="btn btn-accent btn-lg">Get started free</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="VitSee home">
+          <img src="assets/vitsee-logo.png" alt="" width="32" height="32">
+          <span class="brand-text">Vit<span class="brand-accent">$</span>ee</span>
+        </a>
+        <p>See what care costs on your plan, before you book. Ohio only for now.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <a href="features.html">Features</a>
+          <a href="ai-apps.html">AI apps</a>
+          <a href="index.html#procedures">Procedures</a>
+          <a href="insights.html">Insights</a>
+          <a href="https://app.vitsee.com/login">Sign in</a>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="mailto:hello@vitsee.com">hello@vitsee.com</a>
+        </div>
+        <div class="footer-col">
+          <h5>Legal</h5>
+          <a href="https://app.vitsee.com/privacy">Privacy Policy</a>
+          <a href="https://app.vitsee.com/health-data-privacy">Consumer Health Data Privacy</a>
+          <a href="https://app.vitsee.com/terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 VitSee. All rights reserved.</span>
+      <span>Prices are estimates from insurers' published files. Confirm with your provider before you book.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

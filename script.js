@@ -74,4 +74,27 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', spy, { passive: true });
     window.addEventListener('resize', spy);
   }
+
+  // Copy buttons (the connector address on the AI apps page). Hidden until script runs; the address stays
+  // selectable text without it.
+  document.querySelectorAll('.copy-btn[data-copy]').forEach(function (btn) {
+    var source = document.querySelector(btn.getAttribute('data-copy'));
+    if (!source || !navigator.clipboard) return;
+    btn.hidden = false;
+    var timer;
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(source.textContent.trim()).then(function () {
+        btn.textContent = 'Copied';
+        btn.classList.add('done');
+        clearTimeout(timer);
+        timer = setTimeout(function () { btn.textContent = 'Copy'; btn.classList.remove('done'); }, 2000);
+      }, function () {
+        var range = document.createRange();
+        range.selectNodeContents(source);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      });
+    });
+  });
 });
